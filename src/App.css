@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+}
+
+body {
+  padding: 8px;
+  background-color: rgb(224, 225, 233);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.instructions {
+  padding: 20px 0px;
+}
+
+.gameboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
